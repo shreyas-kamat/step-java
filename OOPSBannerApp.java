@@ -1,16 +1,23 @@
 /**
- * OOPSBannerApp is a simple Java application that demonstrates
- * basic Object-Oriented Programming concepts by printing "OOPS" 
- * as an ASCII art banner to the console.
- * 
- * This class serves as an entry point for the application and showcases
- * the use of arrays and for-each loops.
- * 
- * @author STEP Student
- * @version 4.0
+ * OOPSBannerApp UC5 – Render OOPS as Banner using Inline Array Initialization
+ *
+ * This use case extends UC4 by defining and populating the String array in a more
+ * concise way at the time of declaration using String.join() method to create each
+ * line of the banner. This further enhances code readability and maintainability.
+ *
+ * @author Developer
+ * @version 5.0
  */
 public class OOPSBannerApp {
-    
+
+    // Extend the user story 4 to further develop the OOPS Banner Application by
+    // not only using String arrays to hold banner lines and printing them in a
+    // loop, but also by defining and populating the array in a more concise way
+    // at the time of declaration using String.join() method to create each line
+    // of the banner.
+
+    // Hint: -
+
     /**
      * Main method - entry point of the application.
      * Prints the OOPS banner using asterisks and spaces.
@@ -20,8 +27,9 @@ public class OOPSBannerApp {
      * @param args Command line arguments (not used in this application)
      */
     public static void main(String[] args) {
-        // Create a String array to store all seven lines of the OOPS banner
-        String[] bannerLines = {
+        // Define String Array variable to hold the OOPS banner lines
+        // Each line represents a row in the banner for the letters O, O, P, S
+        String[] lines = {
             String.join("", " ***   ", " ***   ", " ***** ", "  *****"),
             String.join("", "*   *  ", "*   *  ", "*     *", " *    "),
             String.join("", "*   *  ", "*   *  ", "*     *", " *    "),
@@ -31,8 +39,9 @@ public class OOPSBannerApp {
             String.join("", " ***   ", " ***   ", "*      ", " ***** ")
         };
         
-        // Use a for-each loop to iterate through the array and print each line
-        for (String line : bannerLines) {
+        // Use a loop to print each line of the banner to create the
+        // visual effect for the message "OOPS"
+        for (String line : lines) {
             System.out.println(line);
         }
     }
